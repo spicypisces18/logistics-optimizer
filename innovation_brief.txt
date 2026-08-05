@@ -2,7 +2,7 @@ NexGen Logistics - Predictive Delivery Optimizer
 Innovation Brief
 Submitted by: Kunjika Nagpal
 Date: October 29, 2025
-Challenge: Logistics Innovation Challenge - OFI Services AI Internship 2025
+Challenge: Logistics Innovation Challenge - 2025
 
 Executive Summary
 NexGen Logistics faces a 46.7% delay rate causing ₹2.5L monthly losses. This project delivers a machine learning system that predicts delivery delays and recommends optimal carriers, achieving ₹26,600 net monthly benefit (475% ROI) despite operating with limited data.
